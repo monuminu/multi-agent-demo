@@ -1,0 +1,38 @@
+.theme-toggle {
+  position: relative;
+  margin-left: 1rem;
+}
+
+.theme-toggle-button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.theme-toggle-button:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.dark .theme-toggle-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.theme-toggle .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.dark .theme-toggle-button {
+  color: #f9fafb;
+}
+
+.light .theme-toggle-button {
+  color: #4b5563;
+}

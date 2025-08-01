@@ -1,0 +1,35 @@
+[tool.black]
+line-length = 120
+
+[tool.poetry]
+name = "backend"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+aiohttp = "^3.10.11"
+azure-cognitiveservices-speech = "^1.41.1"
+numpy = "^2.1.2"
+azure-search-documents = "^11.5.2"
+pydantic = "^2.10.6"
+azure-identity = "^1.20.0"
+pandas = "^2.2.3"
+openpyxl = "^3.1.5"
+torch = "^2.6.0"
+torchaudio = "^2.6.0"
+
+
+[tool.poetry.group.dev.dependencies]
+aiohttp-devtools = "^1.1.2"
+
+
+[tool.poetry.group.lint.dependencies]
+isort = "^5.13.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

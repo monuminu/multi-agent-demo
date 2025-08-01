@@ -1,0 +1,3 @@
+"""
+Airline agents package initialization
+"""

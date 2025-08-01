@@ -1,0 +1,24 @@
+services:
+  backend:
+    build:
+      context: .
+      target: backend
+    image: webappmano9876.azurecr.io/backend:latest
+    platform: linux/amd64      
+    container_name: backend
+    ports:
+      - 8080:8080
+    env_file:
+      - backend/azure.env
+  web:
+    build:
+      context: .
+      target: web
+    image: webappmano9876.azurecr.io/frontend:latest
+    platform: linux/amd64
+    container_name: frontend
+    ports:
+      - 3000:3000
+    environment:
+      - REACT_APP_WS_BASE_URL=ws://localhst:8080
+      - REACT_APP_API_BASE_URL=http://backend:8080
